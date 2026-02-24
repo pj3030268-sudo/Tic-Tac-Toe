@@ -12,14 +12,17 @@ body{
     justify-content: center;
     align-items: center;
 }
+
+
 .game{
     height: 60vmin;
     width: 60vmin;
-    display: flex;
-    flex-wrap: wrap;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    grid-template-rows: repeat(3,1fr);
+    gap: 2vmin;
     justify-content: center;
     align-items: center;
-    gap: 0.8rem;
 }
 .box{
     height: 18vmin;
@@ -30,6 +33,7 @@ body{
     background-color: blueviolet;
     color: gold;
     font-size: 8vmin;
+    
 }
 #reset-btn{
     padding: 1rem;
